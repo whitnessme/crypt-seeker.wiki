@@ -1,1 +1,1 @@
-_[CryptSeeker Repo](https://github.com/whitnessme/crypt-seeker)_ | _[Whitney's LinkedIn](https://www.linkedin.com/in/whitneylynnminson/)_
+_[CryptSeeker Repo](https://github.com/whitnessme/crypt-seeker)_ | _[Whitney's Github](https://github.com/whitnessme)_ | _[Whitney's LinkedIn](https://www.linkedin.com/in/whitneylynnminson/)_
