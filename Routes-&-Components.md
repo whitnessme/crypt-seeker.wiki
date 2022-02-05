@@ -20,7 +20,7 @@
     * _within `<HauntInfo />`_
         * `<HauntFeatures />`
 
-### 3. User Trips _'/users/:userId/trips_
+### 3. User Trips _'/users/:userId/trips'_
 * User information on left column
     * `<UserInfo />`
 * Number of trips
@@ -30,5 +30,5 @@
         * `<Trip />`
 * Saves _(later implementation)_
 
-### 4. Host Profile _'/hosts/:userId/listings_
+### 4. Host Profile _'/hosts/:userId/listings'_
 * 
