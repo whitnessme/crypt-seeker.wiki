@@ -1,3 +1,3 @@
 # Database Schema
 
-![CryptCreeper](https://user-images.githubusercontent.com/89945390/152619732-7288ad1b-f1a1-495d-b644-4b4236194ad8.png)
+![CryptSeeker](https://user-images.githubusercontent.com/89945390/152621811-a4301f3e-fd0a-4c2e-90f3-d37f33eeb9bc.png)
