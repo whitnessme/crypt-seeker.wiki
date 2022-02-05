@@ -1,6 +1,6 @@
 # Routes
 
-### Landing Page _'/'_ `<Landing />`
+### 1. Landing Page _'/'_ `<Landing />`
 * Welcome message
 * Large Photo
 * Search bar _(later implementation)_
@@ -8,7 +8,7 @@
 * Scroll to see list of haunts
    * `<Haunt List />`
 
-### Haunt Page _'/haunts/hauntId'_ `<Haunt />`
+### 2. Haunt Page _'/haunts/hauntId'_ `<Haunt />`
 * Photos horizontal view
     * `<HauntPhotos />`
 * Name and information on left column (transforms to mini sticky on scroll)
@@ -20,7 +20,7 @@
     * _within `<HauntInfo />`_
         * `<HauntFeatures />`
 
-### User Trips _'/users/:userId/trips_
+### 3. User Trips _'/users/:userId/trips_
 * User information on left column
     * `<UserInfo />`
 * Number of trips
@@ -30,5 +30,5 @@
         * `<Trip />`
 * Saves _(later implementation)_
 
-### Host Profile _'/hosts/:userId/listings_
+### 4. Host Profile _'/hosts/:userId/listings_
 * 
