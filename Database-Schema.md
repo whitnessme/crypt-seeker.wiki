@@ -1,3 +1,3 @@
 # Database Schema
 
-![CryptSeeker](https://user-images.githubusercontent.com/89945390/152621811-a4301f3e-fd0a-4c2e-90f3-d37f33eeb9bc.png)
+![Crypt Seeker Diagram](https://github.com/whitnessme/crypt-seeker/blob/fa8fd30e73e6ff0453c1f6e7a7a4761f15c93636/frontend/public/images/diagram_CS_solo_react.png)
