@@ -1,0 +1,1 @@
+_[Whitney's LinkedIn](https://www.linkedin.com/in/whitneylynnminson/)_
