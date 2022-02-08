@@ -5,11 +5,11 @@
     * Create a haunt listing
     * See their haunt page
     * Update their haunts information (price, summary, features)
+    * Add more photos to the haunt listing
     * Delete haunt listings
 
 * _Logged in **regular** users can:_
     * See a haunt's photos and information
-    * Add photos to haunts they have visited
     * Click a button to start booking process
 
 
